@@ -1,12 +1,12 @@
 Java React FullStack E-Commerce App
 
 About-
-A full-stack e-commerce platform built with Spring Boot (Java) for the backend and React.js for the frontend, integrated with MySQL. The application supports user registration/login, product browsing, cart management, order placement, and an optional admin panel for inventory management. It demonstrates modern web development practices, including RESTful APIs, JWT-based authentication, and Dockerized deployment, designed to showcase full-stack development skills.
+A full-stack e-commerce platform built with Spring Boot (Java) for the backend and React.js for the frontend, integrated with PostgreSQl. The application supports user registration/login, product browsing, cart management, order placement, and an optional admin panel for inventory management. It demonstrates modern web development practices, including RESTful APIs, JWT-based authentication, and Dockerized deployment, designed to showcase full-stack development skills.
 
 🚀 Tech Stack-
 »Backend: Spring Boot, Java 17+, Maven
 »Frontend: React.js, Axios, Bootstrap
-»Database: MySQL (H2 for development)
+»Database: PostgreSQL (H2 for development)
 »Deployment: Docker, Vercel/Netlify (frontend), Render/Railway (backend), PlanetScale/Railway MySQL (database)
 
 🎯 Features-
@@ -48,7 +48,7 @@ Prerequisites-
 cd backend
 
 2.Configure the database in src/main/resources/application.properties:
-spring.datasource.url=jdbc:mysql://localhost:3306/ecommerce_db
+spring.datasource.url=your_database_url
 spring.datasource.username=root
 spring.datasource.password=your_password
 spring.jpa.hibernate.ddl-auto=update
@@ -97,13 +97,11 @@ Frontend (client/):
 
 👨‍💻 Author
 
-Sarthak Saraswat
-GitHub: Sarthak-Saraswat
+Aayush Verma
+GitHub:me-aayush
 
 
-📽️ Video Walkthrough-
 
-https://github.com/user-attachments/assets/36d6ba85-4865-4e8e-92f2-32e9c5d1ff90
 
 
 
